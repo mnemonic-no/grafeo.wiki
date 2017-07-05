@@ -1,1 +1,1 @@
-Welcome to the act-platform wiki!
+Welcome to the ACT platform wiki! Make sure to read the introduction to the [Object-Fact-Model](https://github.com/mnemonic-no/act-platform/wiki/Object-Fact-Model) before you continue.
