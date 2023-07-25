@@ -1,5 +1,5 @@
 # Overview
-The Object-Fact-Model of the ACT platform consists of a large set of *objects*, such as indicators, threat actors, and object descriptors, on which the system can attribute *facts* collected from analysis and intelligence sources. Each object represents a real world eternal entity, which exists (theoretically at least) independently of any other information, such as an IP, a person, a file, etc. 
+The basic building block of grafeo is the Object-Fact-Model which consists of a large set of *objects*, such as indicators, threat actors, and object descriptors, on which the system can attribute *facts* collected from analysis and intelligence sources. Each object represents a real world eternal entity, which exists (theoretically at least) independently of any other information, such as an IP, a person, a file, etc. 
 
 It is the facts and relations between objects which are attributed on the objects that may be added from different sources. Such facts may be uncertain, may be sensitive, and even contradicting or overlapping, and need to be traceable and backed by evidence and assessments.
 
